@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lakshit Jain Profile Card</title>
+
+  <!-- Font Awesome --> 
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#f2f2f2;
+    }
+
+    .card{
+      width:320px;
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    /* Top Background */
+    .top{
+      height:120px;
+      background:#4a90e2;
+      position:relative;
+    }
+
+
+
+    /* Profile Image */
+    .profile-img{
+      width:120px;
+      height:120px;
+      border-radius:50%;
+      border:5px solid #4a90e2;
+      overflow:hidden;
+      position:absolute;
+      bottom:-40px;
+      left:50%;
+      transform:translateX(-50%);
+      background:white;
+    }
+
+    .profile-img img{
+      width:100%;
+      height:130%;
+      object-fit:cover;
+    }
+
+    .content{
+      margin-top:70px;
+      padding:20px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:12px;
+    }
+
+    .content h2{
+      font-size:24px;
+      color:#222;
+    }
+
+    .content p{
+      color:gray;
+      font-size:15px;
+    }
+
+    /* Social Icons */
+    .social{
+      width:100%;
+      display:flex;
+      justify-content:center;
+      gap:12px;
+    }
+
+    .social a{
+      width:35px;
+      height:35px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-decoration:none;
+      color:white;
+      font-size:16px;
+    }
+
+    .facebook{
+      background:#1877f2;
+    }
+
+    .youtube{
+      background:#ff0000;
+    }
+
+    .instagram{
+      background:#e1306c;
+    }
+
+    .twitter{
+      background:#1da1f2;
+    }
+
+    /* Buttons */
+    .buttons{
+      width:100%;
+      display:flex;
+      justify-content:center;
+      gap:10px;
+      margin-top:10px;
+    }
+
+    .buttons button{
+      padding:8px 18px;
+      border:none;
+      border-radius:5px;
+      font-size:14px;
+      cursor:pointer;
+      color:white;
+    }
+
+    .subscribe{
+      background:#4a90e2;
+    }
+
+    .message{
+      background:#4a90e2;
+    }
+
+    /* Stats */
+    .stats{
+      width:100%;
+      display:flex;
+      justify-content:space-around;
+      margin-top:15px;
+      
+      padding-top:15px;
+    }
+
+    .stat{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:5px;
+      color:black;
+    }
+
+    .stat i{
+      color:#222;
+      font-size:18px;
+    }
+
+    .stat span{
+      font-weight:bold;
+      color:#222;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <div class="top">
+
+      <div class="profile-img">
+        <img src="MyPic.jpeg" alt="Lakshit Jain">
+      </div>
+
+    </div>
+
+    <div class="content">
+
+      <h2>Lakshit Jain</h2>
+      <p>B.Tech CSE (AIML) Student</p>
+
+      <!-- Social Icons -->
+      <div class="social">
+
+        <a href="#" class="facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#" class="youtube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <a href="#" class="instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#" class="twitter">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+
+      </div>
+
+      <!-- Buttons -->
+      <div class="buttons">
+        <button class="subscribe">Follow</button>
+        <button class="message">Message</button>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats">
+
+        <div class="stat">
+          <i class="fa-regular fa-heart"></i>
+          <span>150</span>
+        </div>
+
+        <div class="stat">
+          <i class="fa-regular fa-comment"></i>
+          <span>45</span>
+        </div>
+
+        <div class="stat">
+          <i class="fa-solid fa-share"></i>
+          <span>20</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
